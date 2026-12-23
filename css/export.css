@@ -1,0 +1,44 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f4f7f8;
+  color: #223;
+}
+
+.export-card {
+  max-width: 22em;
+  margin: 15vh auto 0;
+  padding: 2em;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.export-card h1 {
+  margin: 0;
+  font-size: 1.4em;
+}
+
+.export-card button {
+  width: 100%;
+  padding: 0.9em;
+  border-radius: 8px;
+  font-size: 1.05em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.export-card button:disabled {
+  background-color: #b8c2c6;
+  cursor: default;
+}
+
+.export-card .links {
+  margin-bottom: 0;
+  font-size: 0.9em;
+  color: #889;
+}
+
+.export-card a {
+  color: #089;
+}

@@ -4,12 +4,13 @@ myPath = myPath.match(/(.*\/)/)[1];
 const IdbFolder = "idbSound/";
 const CacheFolder = 'cacheControl/';
 const AppName = 'speech2sing';
-const Version = 'v1.0.1';
+const Version = 'v1.0.2';
 const CacheName = AppName + '-' + Version;
 const AppFiles = [
   '.',
   'index.html',
   'record.html',
+  'export.html',
   'changepitch.html',
   'pitch.html',
   'segment.html',
@@ -26,10 +27,13 @@ const AppFiles = [
   'js/pitch.js',
   'js/pitchworker.js',
   'js/record.js',
+  'js/export.js',
   'js/segment.js',
   'js/storage.js',
+  'js/zip.js',
   'css/alertbox.css',
-  'css/style.css'
+  'css/style.css',
+  'css/export.css'
 ];
 
 self.addEventListener('fetch', function(event) {
